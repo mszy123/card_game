@@ -1,0 +1,19 @@
+.waste {
+  width: 100%;
+  height: 150px;
+  position: relative;
+}
+
+.waste .card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .waste {
+    height: 120px;
+  }
+}

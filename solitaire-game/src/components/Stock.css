@@ -1,0 +1,27 @@
+.stock {
+  width: 100%;
+  height: 150px;
+  border: 2px solid #ffffff55;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.pile-empty {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #ffffff55;
+}
+
+.pile-empty::after {
+  content: '⟳'; /* Refresh symbol */
+}
+
+@media (max-width: 600px) {
+  .stock {
+    height: 120px;
+  }
+}

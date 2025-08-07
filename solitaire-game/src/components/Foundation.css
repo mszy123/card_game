@@ -1,0 +1,21 @@
+.foundation {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.pile {
+  width: 100%;
+  height: 150px;
+  border: 2px dashed #ffffff55;
+  border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+  .foundation {
+    gap: 10px;
+  }
+  .pile {
+    height: 120px;
+  }
+}

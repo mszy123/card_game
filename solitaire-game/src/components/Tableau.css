@@ -1,0 +1,34 @@
+.tableau {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 20px;
+}
+
+.pile {
+  position: relative;
+  width: 100%;
+  min-height: 150px; /* Give some height to empty piles */
+}
+
+.pile .card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  transform-origin: top;
+}
+
+/* Stagger the cards in the pile */
+.pile .card:not(:first-child) {
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .tableau {
+    gap: 10px;
+  }
+  .pile .card:not(:first-child) {
+    margin-top: 10px;
+  }
+}
